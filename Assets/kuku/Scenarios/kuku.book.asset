@@ -36,8 +36,16 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
+      - Bg
+      - "\u8D70\u5ECA"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - Character
+      - "\u541B\u541B_\u9ED8\u8A8D"
       - 
       - 
       - 
@@ -48,11 +56,25 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 2
-      debugIndex: 2
+    - rowIndex: 3
+      debugIndex: 3
       strings:
-      - 
-      - 
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 6
+      strings:
+      - Character
+      - "\u67E5\u723E_\u9ED8\u8A8D"
       - 
       - 
       - 
@@ -63,11 +85,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 3
-      debugIndex: 3
+    - rowIndex: 6
+      debugIndex: 7
       strings:
-      - EndScenario
-      - 
+      - Bg
+      - "\u5496\u5561\u5EF3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 8
+      strings:
+      - Character
+      - "\u541B\u541B_\u9ED8\u8A8D"
       - 
       - 
       - 
@@ -80,7 +110,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Start
     type: 1
-    textLength: 92
+    textLength: 149
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
     entityIndexTbl: 
@@ -114,9 +144,41 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - "\u541B\u541B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - 1.1.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u67E5\u723E_\u9ED8\u8A8D"
+      - "\u67E5\u723E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - 1.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Character
     type: 1
-    textLength: 166
+    textLength: 196
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
   - rows:
@@ -142,9 +204,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u8D70\u5ECA"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 2
+      - 
+      - "\u8D70\u5ECA.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5496\u5561\u5EF3"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 2
+      - 
+      - "\u5496\u5561\u5EF3.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 136
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
   - rows:
@@ -486,8 +578,16 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
+      - Bg
+      - "\u8D70\u5ECA"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - Character
+      - "\u541B\u541B_\u9ED8\u8A8D"
       - 
       - 
       - 
@@ -498,11 +598,31 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 2
-      debugIndex: 2
+    - rowIndex: 3
+      debugIndex: 3
       strings:
-      - 
-      - 
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - Character
+      - "\u67E5\u723E_\u9ED8\u8A8D"
       - 
       - 
       - 
@@ -513,11 +633,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 3
-      debugIndex: 3
+    - rowIndex: 7
+      debugIndex: 7
       strings:
-      - EndScenario
-      - 
+      - Bg
+      - "\u5496\u5561\u5EF3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - Character
+      - "\u541B\u541B_\u9ED8\u8A8D"
       - 
       - 
       - 
@@ -530,6 +658,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Start
     type: 1
-    textLength: 92
+    textLength: 149
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
