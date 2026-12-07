@@ -57,6 +57,14 @@ MonoBehaviour:
       - .5
       - 
       - 1.1.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - icon/1.1.png
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -73,12 +81,20 @@ MonoBehaviour:
       - .5
       - 
       - 1.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - icon/1.png
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Character
     type: 1
-    textLength: 196
+    textLength: 218
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
   - rows:
@@ -134,9 +150,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Event/\u83DC\u55AE"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Texture
     type: 1
-    textLength: 136
+    textLength: 157
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
   - rows:
@@ -346,9 +377,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - RB
+      - RB
+      - Bgm
+      - RB.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 50
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
   - rows:
