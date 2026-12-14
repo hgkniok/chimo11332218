@@ -195,6 +195,8 @@ MonoBehaviour:
       - 
       - 
       - "\u55EF\u2026"
+      - 
+      - 3
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -247,6 +249,8 @@ MonoBehaviour:
       - 
       - 
       - "\u6211\u559D\u6AB8\u6AAC\u6C41!\u8B1D\u8B1D!"
+      - 
+      - 4
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -292,6 +296,8 @@ MonoBehaviour:
       - 
       - 
       - "\u2026\u90A3\u6211\u8DDF\u5B78\u9577\u4E00\u6A23\u597D\u4E86!"
+      - 
+      - 5
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -326,7 +332,7 @@ MonoBehaviour:
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 27
-      debugIndex: 30
+      debugIndex: 33
       strings:
       - 
       - "\u541B\u541B_\u9ED8\u8A8D"
@@ -337,12 +343,264 @@ MonoBehaviour:
       - 
       - 
       - "\u5B78\u9577\u597D\u7D33\u58EB\u2026"
+      - 
+      - 6
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 28
+      debugIndex: 37
+      strings:
+      - BgEvent
+      - CG01
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 29
+      debugIndex: 38
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 30
+      debugIndex: 39
+      strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 31
+      debugIndex: 40
+      strings:
+      - Bg
+      - "\u5496\u5561\u5EF3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 32
+      debugIndex: 41
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5929\u554A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 33
+      debugIndex: 42
+      strings:
+      - Shake
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - "time=1.5 \nx=30 \ny=10"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 34
+      debugIndex: 43
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "<color=#EA0000>\u5B78\u9577\u2026\u6211\u53EF\u4EE5\u611F\u53D7\u5230\u6211\u6709\u4E00\u9846\u6F8E\u62DC\u7684\u5FC3\u5728\u64B2\u901A\u64B2\u901A\u5F97\u8DF3\u52D5\u2026</color>"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 35
+      debugIndex: 44
+      strings:
+      - 
+      - "\u67E5\u723E_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "(\u76EF...)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 36
+      debugIndex: 45
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "(\u600E\u3001\u600E\u9EBC\u4E86\u2026\u5B78\u9577\u600E\u9EBC\u4E00\u76F4\u76EF\u8457\u6211\u770B\u2026)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 37
+      debugIndex: 46
+      strings:
+      - 
+      - "\u67E5\u723E_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "<b>(\u76EF\u2026\u2026)</b>"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 38
+      debugIndex: 47
+      strings:
+      - FadeOut
+      - '#8F4586'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 39
+      debugIndex: 48
+      strings:
+      - FadeIn
+      - black
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 40
+      debugIndex: 50
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "(\u75FE\u75FE\u55DA\u55DA\u55DA\u55DA\u55DA)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 41
+      debugIndex: 51
+      strings:
+      - 
+      - "\u67E5\u723E_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u541B\u541B\u4F60\u4E0D\u559D\u55CE?"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 42
+      debugIndex: 52
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4EC0\u3001\u4EC0\u9EBC?!"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 43
+      debugIndex: 53
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u541B\u541B\u4F4E\u982D\u770B\u4E86\u770B\u81EA\u5DF1\u4E00\u53E3\u672A\u52D5\u7684\u98F2\u54C1"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 44
+      debugIndex: 54
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5594\u2026\u5594!!\u54C8\u54C8\u2026\u6211\u73FE\u5728\u559D!!"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 45
+      debugIndex: 55
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "(\u5495\u5695\u5495\u5695)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 46
+      debugIndex: 56
+      strings:
+      - 
+      - "\u67E5\u723E_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54C8\u54C8 \u541B\u541B\u771F\u662F\u6709\u8DA3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 47
+      debugIndex: 57
+      strings:
+      - 
+      - "\u67E5\u723E_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7B49\u6211\u5011\u559D\u5B8C\uFF0C\u4E00\u8D77\u53BB\u516C\u5712\u5750\u5750\u5427"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Start
     type: 1
-    textLength: 415
+    textLength: 738
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
     entityIndexTbl: 
@@ -497,9 +755,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Texture
     type: 1
-    textLength: 157
+    textLength: 168
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
   - rows:
@@ -1022,6 +1295,8 @@ MonoBehaviour:
       - 
       - 
       - "\u55EF\u2026"
+      - 
+      - 3
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1074,6 +1349,8 @@ MonoBehaviour:
       - 
       - 
       - "\u6211\u559D\u6AB8\u6AAC\u6C41!\u8B1D\u8B1D!"
+      - 
+      - 4
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1125,6 +1402,8 @@ MonoBehaviour:
       - 
       - 
       - "\u2026\u90A3\u6211\u8DDF\u5B78\u9577\u4E00\u6A23\u597D\u4E86!"
+      - 
+      - 5
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1160,6 +1439,24 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 30
       debugIndex: 30
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 31
+      debugIndex: 31
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 32
+      debugIndex: 32
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 33
+      debugIndex: 33
       strings:
       - 
       - "\u541B\u541B_\u9ED8\u8A8D"
@@ -1170,11 +1467,287 @@ MonoBehaviour:
       - 
       - 
       - "\u5B78\u9577\u597D\u7D33\u58EB\u2026"
+      - 
+      - 6
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 34
+      debugIndex: 34
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 35
+      debugIndex: 35
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 36
+      debugIndex: 36
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 37
+      debugIndex: 37
+      strings:
+      - BgEvent
+      - CG01
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 38
+      debugIndex: 38
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 39
+      debugIndex: 39
+      strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 40
+      debugIndex: 40
+      strings:
+      - Bg
+      - "\u5496\u5561\u5EF3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 41
+      debugIndex: 41
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5929\u554A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 42
+      debugIndex: 42
+      strings:
+      - Shake
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - "time=1.5 \nx=30 \ny=10"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 43
+      debugIndex: 43
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "<color=#EA0000>\u5B78\u9577\u2026\u6211\u53EF\u4EE5\u611F\u53D7\u5230\u6211\u6709\u4E00\u9846\u6F8E\u62DC\u7684\u5FC3\u5728\u64B2\u901A\u64B2\u901A\u5F97\u8DF3\u52D5\u2026</color>"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 44
+      debugIndex: 44
+      strings:
+      - 
+      - "\u67E5\u723E_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "(\u76EF...)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 45
+      debugIndex: 45
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "(\u600E\u3001\u600E\u9EBC\u4E86\u2026\u5B78\u9577\u600E\u9EBC\u4E00\u76F4\u76EF\u8457\u6211\u770B\u2026)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 46
+      debugIndex: 46
+      strings:
+      - 
+      - "\u67E5\u723E_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "<b>(\u76EF\u2026\u2026)</b>"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 47
+      debugIndex: 47
+      strings:
+      - FadeOut
+      - '#8F4586'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 48
+      debugIndex: 48
+      strings:
+      - FadeIn
+      - black
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 49
+      debugIndex: 49
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 50
+      debugIndex: 50
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "(\u75FE\u75FE\u55DA\u55DA\u55DA\u55DA\u55DA)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 51
+      debugIndex: 51
+      strings:
+      - 
+      - "\u67E5\u723E_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u541B\u541B\u4F60\u4E0D\u559D\u55CE?"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 52
+      debugIndex: 52
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4EC0\u3001\u4EC0\u9EBC?!"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 53
+      debugIndex: 53
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u541B\u541B\u4F4E\u982D\u770B\u4E86\u770B\u81EA\u5DF1\u4E00\u53E3\u672A\u52D5\u7684\u98F2\u54C1"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 54
+      debugIndex: 54
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5594\u2026\u5594!!\u54C8\u54C8\u2026\u6211\u73FE\u5728\u559D!!"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 55
+      debugIndex: 55
+      strings:
+      - 
+      - "\u541B\u541B_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "(\u5495\u5695\u5495\u5695)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 56
+      debugIndex: 56
+      strings:
+      - 
+      - "\u67E5\u723E_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54C8\u54C8 \u541B\u541B\u771F\u662F\u6709\u8DA3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 57
+      debugIndex: 57
+      strings:
+      - 
+      - "\u67E5\u723E_\u9ED8\u8A8D"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7B49\u6211\u5011\u559D\u5B8C\uFF0C\u4E00\u8D77\u53BB\u516C\u5712\u5750\u5750\u5427"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Start
     type: 1
-    textLength: 415
+    textLength: 738
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
