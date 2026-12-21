@@ -332,6 +332,18 @@ MonoBehaviour:
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 27
+      debugIndex: 31
+      strings:
+      - Particle
+      - Particle System
+      - "\u5FC3\u5FC3"
+      - 
+      - 0
+      - 0
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 28
       debugIndex: 33
       strings:
       - 
@@ -348,7 +360,16 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 28
+    - rowIndex: 29
+      debugIndex: 34
+      strings:
+      - ParticleOff
+      - Particle System
+      - StopEmitting
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 30
       debugIndex: 37
       strings:
       - BgEvent
@@ -356,21 +377,21 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 29
+    - rowIndex: 31
       debugIndex: 38
       strings:
       - WaitInput
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 30
+    - rowIndex: 32
       debugIndex: 39
       strings:
       - BgEventOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 31
+    - rowIndex: 33
       debugIndex: 40
       strings:
       - Bg
@@ -378,7 +399,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 32
+    - rowIndex: 34
       debugIndex: 41
       strings:
       - 
@@ -393,7 +414,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 33
+    - rowIndex: 35
       debugIndex: 42
       strings:
       - Shake
@@ -402,7 +423,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 34
+    - rowIndex: 36
       debugIndex: 43
       strings:
       - 
@@ -417,7 +438,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 35
+    - rowIndex: 37
       debugIndex: 44
       strings:
       - 
@@ -432,7 +453,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 36
+    - rowIndex: 38
       debugIndex: 45
       strings:
       - 
@@ -447,7 +468,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 37
+    - rowIndex: 39
       debugIndex: 46
       strings:
       - 
@@ -462,7 +483,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 38
+    - rowIndex: 40
       debugIndex: 47
       strings:
       - FadeOut
@@ -470,7 +491,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 39
+    - rowIndex: 41
       debugIndex: 48
       strings:
       - FadeIn
@@ -478,7 +499,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 40
+    - rowIndex: 42
       debugIndex: 50
       strings:
       - 
@@ -493,7 +514,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 41
+    - rowIndex: 43
       debugIndex: 51
       strings:
       - 
@@ -508,7 +529,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 42
+    - rowIndex: 44
       debugIndex: 52
       strings:
       - 
@@ -523,7 +544,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 43
+    - rowIndex: 45
       debugIndex: 53
       strings:
       - 
@@ -538,7 +559,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 44
+    - rowIndex: 46
       debugIndex: 54
       strings:
       - 
@@ -553,7 +574,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 45
+    - rowIndex: 47
       debugIndex: 55
       strings:
       - 
@@ -568,7 +589,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 46
+    - rowIndex: 48
       debugIndex: 56
       strings:
       - 
@@ -583,7 +604,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 47
+    - rowIndex: 49
       debugIndex: 57
       strings:
       - 
@@ -600,7 +621,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Start
     type: 1
-    textLength: 738
+    textLength: 803
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
     entityIndexTbl: 
@@ -784,9 +805,17 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u5FC3\u5FC3"
+      - Particle System
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Particle
     type: 1
-    textLength: 13
+    textLength: 30
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
   - rows:
@@ -1445,8 +1474,14 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 31
       debugIndex: 31
-      strings: []
-      isEmpty: 1
+      strings:
+      - Particle
+      - Particle System
+      - "\u5FC3\u5FC3"
+      - 
+      - 0
+      - 0
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 32
@@ -1474,8 +1509,11 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 34
       debugIndex: 34
-      strings: []
-      isEmpty: 1
+      strings:
+      - ParticleOff
+      - Particle System
+      - StopEmitting
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 35
@@ -1748,6 +1786,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/kuku/Scenarios/kuku.xls:Start
     type: 1
-    textLength: 738
+    textLength: 803
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 2275784e8150c2e43836e7f9fd78e3c4, type: 3}
